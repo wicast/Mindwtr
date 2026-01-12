@@ -1,0 +1,29 @@
+{
+    "version": "0.5.2",
+    "description": "A complete Getting Things Done (GTD) productivity system for desktop and mobile. ",
+    "homepage": "https://github.com/dongdongbh/Mindwtr",
+    "license": "MIT",
+    "notes": "",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/dongdongbh/Mindwtr/releases/download/v0.5.2/Mindwtr_0.5.2_x64-setup.exe#/dl.7z",
+            "hash": "ADAF9F9FD2FF90651B64816AE869D60E320D2F4BC5DF0656EDBABDA9A2DE2E68"
+        }
+    },
+    "bin": "mindwtr.exe",
+    "shortcuts": [
+        [
+            "mindwtr.exe",
+            "Mindwtr"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "note": "Thanks for using autoupdate, please test your updates!",
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/dongdongbh/Mindwtr/releases/download/v$version/Mindwtr_$version_x64-setup.exe#/dl.7z"
+            }
+        }
+    }
+}
